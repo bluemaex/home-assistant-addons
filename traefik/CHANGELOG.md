@@ -1,5 +1,13 @@
 # Changelog
 
+## traefik 5.0.5 - 2026-12-02
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update traefik Docker tag to v2.11.64 @[renovate[bot]](https://github.com/apps/renovate) (#664)
+
 ## traefik 5.0.4 - 2026-11-15
 
 ### Changes
