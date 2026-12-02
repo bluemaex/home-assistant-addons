@@ -1,5 +1,13 @@
 # Changelog
 
+## grafana-promtail 5.1.0 - 2026-12-02
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) (#667)
+
 ## grafana-promtail 5.0.4 - 2026-11-15
 
 ### Changes
