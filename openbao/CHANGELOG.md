@@ -1,5 +1,13 @@
 # Changelog
 
+## openbao 0.2.4 - 2026-12-02
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.3 @[renovate[bot]](https://github.com/apps/renovate) (#658)
+
 ## openbao 0.2.3 - 2026-11-01
 
 ### Changes
