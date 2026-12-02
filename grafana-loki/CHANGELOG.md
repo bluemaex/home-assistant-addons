@@ -1,5 +1,13 @@
 # Changelog
 
+## grafana-loki 5.0.6 - 2026-12-02
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update grafana/loki Docker tag to v3.7.11 @[renovate[bot]](https://github.com/apps/renovate) (#668)
+
 ## grafana-loki 5.0.5 - 2026-11-15
 
 ### Changes
