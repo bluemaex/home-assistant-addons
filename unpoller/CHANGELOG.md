@@ -1,5 +1,16 @@
 # Changelog
 
+## unpoller 5.2.0 - 2026-12-02
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.6 @[renovate[bot]](https://github.com/apps/renovate) (#659)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.0 @[renovate[bot]](https://github.com/apps/renovate) (#661)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.1 @[renovate[bot]](https://github.com/apps/renovate) (#663)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.2 @[renovate[bot]](https://github.com/apps/renovate) (#666)
+
 ## unpoller 5.1.1 - 2026-11-15
 
 ### Changes
