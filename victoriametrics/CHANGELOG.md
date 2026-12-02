@@ -1,5 +1,13 @@
 # Changelog
 
+## victoriametrics 3.3.0 - 2026-12-02
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update VictoriaMetrics to v1.157.0 @[renovate[bot]](https://github.com/apps/renovate) (#662)
+
 ## victoriametrics 3.2.0 - 2026-11-15
 
 ### Changes
