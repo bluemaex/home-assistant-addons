@@ -1,12 +1,20 @@
 # Changelog
 
+## grafana-promtail 5.2.0 - 2026-12-16
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update mikefarah/yq Docker tag to v4.55.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#679)
+
 ## grafana-promtail 5.1.0 - 2026-12-02
 
 ### Changes
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate[bot]](https://github.com/apps/renovate) (#667)
+- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.6.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#667)
 
 ## grafana-promtail 5.0.4 - 2026-11-15
 
@@ -14,9 +22,9 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.2 @[renovate[bot]](https://github.com/apps/renovate) (#644)
-- ⏫ Update mikefarah/yq Docker tag to v4.54.2 @[renovate[bot]](https://github.com/apps/renovate) (#646)
-- ⏫ Update mikefarah/yq Docker tag to v4.54.3 @[renovate[bot]](https://github.com/apps/renovate) (#648)
+- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#644)
+- ⏫ Update mikefarah/yq Docker tag to v4.54.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#646)
+- ⏫ Update mikefarah/yq Docker tag to v4.54.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#648)
 
 ## grafana-promtail 5.0.3 - 2026-10-26
 
@@ -28,23 +36,23 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.1 @[renovate[bot]](https://github.com/apps/renovate) (#631)
+- ⏫ Update ghcr.io/hassio-addons/debian-base Docker tag to v9.5.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#631)
 
 ## grafana-promtail 5.0.2 - 2026-10-21
 
 ### Changes
 
-- ⏫ Update HomeAssistant hassio-addons debian base image to v9 @[renovate[bot]](https://github.com/apps/renovate) (#560)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v9 @[renovate\[bot\]](https://github.com/apps/renovate) (#560)
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update mikefarah/yq Docker tag to v4.53.2 @[renovate[bot]](https://github.com/apps/renovate) (#530)
-- ⏫ Update grafana/promtail Docker tag to v3.6.11 @[renovate[bot]](https://github.com/apps/renovate) (#542)
-- ⏫ Update mikefarah/yq Docker tag to v4.53.3 @[renovate[bot]](https://github.com/apps/renovate) (#549)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v9.4.0 @[renovate[bot]](https://github.com/apps/renovate) (#586)
-- ⏫ Update mikefarah/yq Docker tag to v4.53.6 @[renovate[bot]](https://github.com/apps/renovate) (#583)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v9.5.0 @[renovate[bot]](https://github.com/apps/renovate) (#605)
-- ⏫ Update mikefarah/yq Docker tag to v4.54.1 @[renovate[bot]](https://github.com/apps/renovate) (#607)
+- ⏫ Update mikefarah/yq Docker tag to v4.53.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#530)
+- ⏫ Update grafana/promtail Docker tag to v3.6.11 @[renovate\[bot\]](https://github.com/apps/renovate) (#542)
+- ⏫ Update mikefarah/yq Docker tag to v4.53.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#549)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v9.4.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#586)
+- ⏫ Update mikefarah/yq Docker tag to v4.53.6 @[renovate\[bot\]](https://github.com/apps/renovate) (#583)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v9.5.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#605)
+- ⏫ Update mikefarah/yq Docker tag to v4.54.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#607)
 
 ## grafana-promtail 5.0.1 - 2026-04-07
 
@@ -52,15 +60,15 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update mikefarah/yq Docker tag to v4.52.1 @[renovate[bot]](https://github.com/apps/renovate) (#485)
-- ⏫ Update mikefarah/yq Docker tag to v4.52.2 @[renovate[bot]](https://github.com/apps/renovate) (#488)
-- ⏫ Update grafana/promtail Docker tag to v3.6.5 @[renovate[bot]](https://github.com/apps/renovate) (#495)
-- ⏫ Update mikefarah/yq Docker tag to v4.52.4 @[renovate[bot]](https://github.com/apps/renovate) (#497)
-- ⏫ Update grafana/promtail Docker tag to v3.6.6 @[renovate[bot]](https://github.com/apps/renovate) (#502)
-- ⏫ Update grafana/promtail Docker tag to v3.6.7 @[renovate[bot]](https://github.com/apps/renovate) (#504)
-- ⏫ Update grafana/promtail Docker tag to v3.6.8 @[renovate[bot]](https://github.com/apps/renovate) (#520)
-- ⏫ Update mikefarah/yq Docker tag to v4.52.5 @[renovate[bot]](https://github.com/apps/renovate) (#521)
-- ⏫ Update grafana/promtail Docker tag to v3.6.10 @[renovate[bot]](https://github.com/apps/renovate) (#527)
+- ⏫ Update mikefarah/yq Docker tag to v4.52.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#485)
+- ⏫ Update mikefarah/yq Docker tag to v4.52.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#488)
+- ⏫ Update grafana/promtail Docker tag to v3.6.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#495)
+- ⏫ Update mikefarah/yq Docker tag to v4.52.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#497)
+- ⏫ Update grafana/promtail Docker tag to v3.6.6 @[renovate\[bot\]](https://github.com/apps/renovate) (#502)
+- ⏫ Update grafana/promtail Docker tag to v3.6.7 @[renovate\[bot\]](https://github.com/apps/renovate) (#504)
+- ⏫ Update grafana/promtail Docker tag to v3.6.8 @[renovate\[bot\]](https://github.com/apps/renovate) (#520)
+- ⏫ Update mikefarah/yq Docker tag to v4.52.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#521)
+- ⏫ Update grafana/promtail Docker tag to v3.6.10 @[renovate\[bot\]](https://github.com/apps/renovate) (#527)
 
 ## grafana-promtail 5.0.0 - 2026-01-24
 
@@ -72,19 +80,19 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update mikefarah/yq Docker tag to v4.46.1 @[renovate[bot]](https://github.com/apps/renovate) (#410)
-- ⏫ Update grafana/promtail Docker tag to v3.5.2 @[renovate[bot]](https://github.com/apps/renovate) (#412)
-- ⏫ Update grafana/promtail Docker tag to v3.5.3 @[renovate[bot]](https://github.com/apps/renovate) (#417)
-- ⏫ Update mikefarah/yq Docker tag to v4.47.1 @[renovate[bot]](https://github.com/apps/renovate) (#418)
-- ⏫ Update grafana/promtail Docker tag to v3.5.4 @[renovate[bot]](https://github.com/apps/renovate) (#433)
-- ⏫ Update mikefarah/yq Docker tag to v4.47.2 @[renovate[bot]](https://github.com/apps/renovate) (#435)
-- ⏫ Update grafana/promtail Docker tag to v3.5.5 @[renovate[bot]](https://github.com/apps/renovate) (#437)
-- ⏫ Update grafana/promtail Docker tag to v3.5.6 @[renovate[bot]](https://github.com/apps/renovate) (#444)
-- ⏫ Update mikefarah/yq Docker tag to v4.48.1 @[renovate[bot]](https://github.com/apps/renovate) (#445)
-- ⏫ Update grafana/promtail Docker tag to v3.5.7 @[renovate[bot]](https://github.com/apps/renovate) (#447)
-- ⏫ Update grafana/promtail Docker tag to v3.5.8 @[renovate[bot]](https://github.com/apps/renovate) (#454)
-- ⏫ Update grafana/promtail Docker tag to v3.6.4 @[renovate[bot]](https://github.com/apps/renovate) (#461)
-- ⏫ Update mikefarah/yq Docker tag to v4.50.1 @[renovate[bot]](https://github.com/apps/renovate) (#458)
+- ⏫ Update mikefarah/yq Docker tag to v4.46.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#410)
+- ⏫ Update grafana/promtail Docker tag to v3.5.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#412)
+- ⏫ Update grafana/promtail Docker tag to v3.5.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#417)
+- ⏫ Update mikefarah/yq Docker tag to v4.47.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#418)
+- ⏫ Update grafana/promtail Docker tag to v3.5.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#433)
+- ⏫ Update mikefarah/yq Docker tag to v4.47.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#435)
+- ⏫ Update grafana/promtail Docker tag to v3.5.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#437)
+- ⏫ Update grafana/promtail Docker tag to v3.5.6 @[renovate\[bot\]](https://github.com/apps/renovate) (#444)
+- ⏫ Update mikefarah/yq Docker tag to v4.48.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#445)
+- ⏫ Update grafana/promtail Docker tag to v3.5.7 @[renovate\[bot\]](https://github.com/apps/renovate) (#447)
+- ⏫ Update grafana/promtail Docker tag to v3.5.8 @[renovate\[bot\]](https://github.com/apps/renovate) (#454)
+- ⏫ Update grafana/promtail Docker tag to v3.6.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#461)
+- ⏫ Update mikefarah/yq Docker tag to v4.50.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#458)
 
 ## grafana-promtail 4.0.0 - 2025-06-21
 
@@ -92,48 +100,48 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update grafana/promtail Docker tag to v2.9.6 @[renovate[bot]](https://github.com/apps/renovate) (#176)
-- ⏫ Update mikefarah/yq Docker tag to v4.43.1 @[renovate[bot]](https://github.com/apps/renovate) (#177)
-- ⏫ Update grafana/promtail Docker tag to v2.9.7 @[renovate[bot]](https://github.com/apps/renovate) (#188)
-- ⏫ Update grafana/promtail Docker tag to v3 @[renovate[bot]](https://github.com/apps/renovate) (#202)
-- ⏫ Update mikefarah/yq Docker tag to v4.44.1 @[renovate[bot]](https://github.com/apps/renovate) (#209)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.3.4 @[renovate[bot]](https://github.com/apps/renovate) (#221)
-- ⏫ Update mikefarah/yq Docker tag to v4.44.2 @[renovate[bot]](https://github.com/apps/renovate) (#226)
-- ⏫ Update ghcr.io/hassio-addons/debian-base/amd64 Docker tag to v7.3.5 @[renovate[bot]](https://github.com/apps/renovate) (#233)
-- ⏫ Update ghcr.io/hassio-addons/debian-base/aarch64 Docker tag to v7.3.5 @[renovate[bot]](https://github.com/apps/renovate) (#234)
-- ⏫ Update grafana/promtail Docker tag to v3.1.0 @[renovate[bot]](https://github.com/apps/renovate) (#237)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.4.0 @[renovate[bot]](https://github.com/apps/renovate) (#241)
-- ⏫ Update mikefarah/yq Docker tag to v4.44.3 @[renovate[bot]](https://github.com/apps/renovate) (#251)
-- ⏫ Update grafana/promtail Docker tag to v3.1.1 @[renovate[bot]](https://github.com/apps/renovate) (#255)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.5.0 @[renovate[bot]](https://github.com/apps/renovate) (#265)
-- ⏫ Update grafana/promtail Docker tag to v3.2.0 @[renovate[bot]](https://github.com/apps/renovate) (#271)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.5.1 @[renovate[bot]](https://github.com/apps/renovate) (#284)
-- ⏫ Update grafana/promtail Docker tag to v3.2.1 @[renovate[bot]](https://github.com/apps/renovate) (#287)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.5.2 @[renovate[bot]](https://github.com/apps/renovate) (#296)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.0 @[renovate[bot]](https://github.com/apps/renovate) (#299)
-- ⏫ Update mikefarah/yq Docker tag to v4.44.5 @[renovate[bot]](https://github.com/apps/renovate) (#302)
-- ⏫ Update grafana/promtail Docker tag to v3.3.0 @[renovate[bot]](https://github.com/apps/renovate) (#304)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.1 @[renovate[bot]](https://github.com/apps/renovate) (#308)
-- ⏫ Update grafana/promtail Docker tag to v3.3.1 @[renovate[bot]](https://github.com/apps/renovate) (#312)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.2 @[renovate[bot]](https://github.com/apps/renovate) (#313)
-- ⏫ Update mikefarah/yq Docker tag to v4.44.6 @[renovate[bot]](https://github.com/apps/renovate) (#314)
-- ⏫ Update grafana/promtail Docker tag to v3.3.2 @[renovate[bot]](https://github.com/apps/renovate) (#322)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.3 @[renovate[bot]](https://github.com/apps/renovate) (#331)
-- ⏫ Update mikefarah/yq Docker tag to v4.45.1 @[renovate[bot]](https://github.com/apps/renovate) (#337)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.7.0 @[renovate[bot]](https://github.com/apps/renovate) (#342)
-- ⏫ Update grafana/promtail Docker tag to v3.4.1 @[renovate[bot]](https://github.com/apps/renovate) (#347)
-- ⏫ Update grafana/promtail Docker tag to v3.4.2 @[renovate[bot]](https://github.com/apps/renovate) (#350)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.7.1 @[renovate[bot]](https://github.com/apps/renovate) (#352)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.0 @[renovate[bot]](https://github.com/apps/renovate) (#362)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.1 @[renovate[bot]](https://github.com/apps/renovate) (#364)
-- ⏫ Update grafana/promtail Docker tag to v3.4.3 @[renovate[bot]](https://github.com/apps/renovate) (#367)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.2 @[renovate[bot]](https://github.com/apps/renovate) (#369)
-- ⏫ Update grafana/promtail Docker tag to v3.5.0 @[renovate[bot]](https://github.com/apps/renovate) (#373)
-- ⏫ Update mikefarah/yq Docker tag to v4.45.2 @[renovate[bot]](https://github.com/apps/renovate) (#379)
-- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.3 @[renovate[bot]](https://github.com/apps/renovate) (#380)
-- ⏫ Update mikefarah/yq Docker tag to v4.45.3 @[renovate[bot]](https://github.com/apps/renovate) (#381)
-- ⏫ Update mikefarah/yq Docker tag to v4.45.4 @[renovate[bot]](https://github.com/apps/renovate) (#384)
-- ⏫ Update grafana/promtail Docker tag to v3.5.1 @[renovate[bot]](https://github.com/apps/renovate) (#390)
+- ⏫ Update grafana/promtail Docker tag to v2.9.6 @[renovate\[bot\]](https://github.com/apps/renovate) (#176)
+- ⏫ Update mikefarah/yq Docker tag to v4.43.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#177)
+- ⏫ Update grafana/promtail Docker tag to v2.9.7 @[renovate\[bot\]](https://github.com/apps/renovate) (#188)
+- ⏫ Update grafana/promtail Docker tag to v3 @[renovate\[bot\]](https://github.com/apps/renovate) (#202)
+- ⏫ Update mikefarah/yq Docker tag to v4.44.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#209)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.3.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#221)
+- ⏫ Update mikefarah/yq Docker tag to v4.44.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#226)
+- ⏫ Update ghcr.io/hassio-addons/debian-base/amd64 Docker tag to v7.3.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#233)
+- ⏫ Update ghcr.io/hassio-addons/debian-base/aarch64 Docker tag to v7.3.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#234)
+- ⏫ Update grafana/promtail Docker tag to v3.1.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#237)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.4.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#241)
+- ⏫ Update mikefarah/yq Docker tag to v4.44.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#251)
+- ⏫ Update grafana/promtail Docker tag to v3.1.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#255)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.5.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#265)
+- ⏫ Update grafana/promtail Docker tag to v3.2.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#271)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.5.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#284)
+- ⏫ Update grafana/promtail Docker tag to v3.2.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#287)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.5.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#296)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#299)
+- ⏫ Update mikefarah/yq Docker tag to v4.44.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#302)
+- ⏫ Update grafana/promtail Docker tag to v3.3.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#304)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#308)
+- ⏫ Update grafana/promtail Docker tag to v3.3.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#312)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#313)
+- ⏫ Update mikefarah/yq Docker tag to v4.44.6 @[renovate\[bot\]](https://github.com/apps/renovate) (#314)
+- ⏫ Update grafana/promtail Docker tag to v3.3.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#322)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.6.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#331)
+- ⏫ Update mikefarah/yq Docker tag to v4.45.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#337)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.7.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#342)
+- ⏫ Update grafana/promtail Docker tag to v3.4.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#347)
+- ⏫ Update grafana/promtail Docker tag to v3.4.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#350)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.7.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#352)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#362)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#364)
+- ⏫ Update grafana/promtail Docker tag to v3.4.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#367)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#369)
+- ⏫ Update grafana/promtail Docker tag to v3.5.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#373)
+- ⏫ Update mikefarah/yq Docker tag to v4.45.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#379)
+- ⏫ Update HomeAssistant hassio-addons debian base image to v7.8.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#380)
+- ⏫ Update mikefarah/yq Docker tag to v4.45.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#381)
+- ⏫ Update mikefarah/yq Docker tag to v4.45.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#384)
+- ⏫ Update grafana/promtail Docker tag to v3.5.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#390)
 
 ## grafana-promtail 3.0.6 - 2024-03-10
 
