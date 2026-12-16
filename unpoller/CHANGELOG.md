@@ -1,15 +1,23 @@
 # Changelog
 
+## unpoller 5.3.0 - 2026-12-16
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.12.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#669)
+
 ## unpoller 5.2.0 - 2026-12-02
 
 ### Changes
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.6 @[renovate[bot]](https://github.com/apps/renovate) (#659)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.0 @[renovate[bot]](https://github.com/apps/renovate) (#661)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.1 @[renovate[bot]](https://github.com/apps/renovate) (#663)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.2 @[renovate[bot]](https://github.com/apps/renovate) (#666)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.6 @[renovate\[bot\]](https://github.com/apps/renovate) (#659)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#661)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#663)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.10.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#666)
 
 ## unpoller 5.1.1 - 2026-11-15
 
@@ -17,10 +25,10 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.2 @[renovate[bot]](https://github.com/apps/renovate) (#641)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.3 @[renovate[bot]](https://github.com/apps/renovate) (#642)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.4 @[renovate[bot]](https://github.com/apps/renovate) (#645)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.5 @[renovate[bot]](https://github.com/apps/renovate) (#652)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#641)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#642)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#645)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#652)
 
 ## unpoller 5.1.0 - 2026-11-01
 
@@ -28,7 +36,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.0 @[renovate[bot]](https://github.com/apps/renovate) (#640)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.9.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#640)
 
 ## unpoller 5.0.4 - 2026-10-26
 
@@ -40,7 +48,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.8.3 @[renovate[bot]](https://github.com/apps/renovate) (#635)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.8.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#635)
 
 ## unpoller 5.0.3 - 2026-10-21
 
@@ -50,7 +58,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.7.0 @[renovate[bot]](https://github.com/apps/renovate) (#627)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v5.7.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#627)
 
 ## unpoller 5.0.2 - 2026-09-04
 
@@ -58,7 +66,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3.5.0 @[renovate[bot]](https://github.com/apps/renovate) (#584)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3.5.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#584)
 
 ## unpoller 5.0.1 - 2026-08-18
 
@@ -66,8 +74,8 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3.3.4 @[renovate[bot]](https://github.com/apps/renovate) (#573)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3.4.1 @[renovate[bot]](https://github.com/apps/renovate) (#580)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3.3.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#573)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3.4.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#580)
 
 ## unpoller 5.0.0 - 2026-06-25
 
@@ -75,8 +83,8 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update HomeAssistant Add-on base image to v3.24 @[renovate[bot]](https://github.com/apps/renovate) (#552)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3 @[renovate[bot]](https://github.com/apps/renovate) (#559)
+- ⏫ Update HomeAssistant Add-on base image to v3.24 @[renovate\[bot\]](https://github.com/apps/renovate) (#552)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v3 @[renovate\[bot\]](https://github.com/apps/renovate) (#559)
 
 ## unpoller 4.0.1 - 2026-04-09
 
@@ -84,18 +92,18 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.24.0 @[renovate[bot]](https://github.com/apps/renovate) (#478)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.25.0 @[renovate[bot]](https://github.com/apps/renovate) (#479)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.27.0 @[renovate[bot]](https://github.com/apps/renovate) (#481)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.28.0 @[renovate[bot]](https://github.com/apps/renovate) (#482)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.29.0 @[renovate[bot]](https://github.com/apps/renovate) (#484)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.30.0 @[renovate[bot]](https://github.com/apps/renovate) (#487)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.32.0 @[renovate[bot]](https://github.com/apps/renovate) (#489)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.33.0 @[renovate[bot]](https://github.com/apps/renovate) (#492)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.34.0 @[renovate[bot]](https://github.com/apps/renovate) (#500)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.35.0 @[renovate[bot]](https://github.com/apps/renovate) (#514)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.38.0 @[renovate[bot]](https://github.com/apps/renovate) (#517)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.39.0 @[renovate[bot]](https://github.com/apps/renovate) (#525)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.24.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#478)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.25.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#479)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.27.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#481)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.28.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#482)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.29.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#484)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.30.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#487)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.32.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#489)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.33.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#492)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.34.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#500)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.35.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#514)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.38.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#517)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.39.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#525)
 
 ## unpoller 4.0.0 - 2026-01-24
 
@@ -107,9 +115,9 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.15.4 @[renovate[bot]](https://github.com/apps/renovate) (#427)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.21.0 @[renovate[bot]](https://github.com/apps/renovate) (#466)
-- ⏫ Update HomeAssistant Add-on base image to v3.23 @[renovate[bot]](https://github.com/apps/renovate) (#468)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.15.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#427)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.21.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#466)
+- ⏫ Update HomeAssistant Add-on base image to v3.23 @[renovate\[bot\]](https://github.com/apps/renovate) (#468)
 
 ## unpoller 3.0.13 - 2025-06-21
 
@@ -117,12 +125,12 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update HomeAssistant Add-on base image to v3.21 @[renovate[bot]](https://github.com/apps/renovate) (#316)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.12.0 @[renovate[bot]](https://github.com/apps/renovate) (#328)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.14.0 @[renovate[bot]](https://github.com/apps/renovate) (#335)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.14.1 @[renovate[bot]](https://github.com/apps/renovate) (#339)
-- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.15.3 @[renovate[bot]](https://github.com/apps/renovate) (#377)
-- ⏫ Update HomeAssistant Add-on base image to v3.22 @[renovate[bot]](https://github.com/apps/renovate) (#397)
+- ⏫ Update HomeAssistant Add-on base image to v3.21 @[renovate\[bot\]](https://github.com/apps/renovate) (#316)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.12.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#328)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.14.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#335)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.14.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#339)
+- ⏫ Update ghcr.io/unpoller/unpoller Docker tag to v2.15.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#377)
+- ⏫ Update HomeAssistant Add-on base image to v3.22 @[renovate\[bot\]](https://github.com/apps/renovate) (#397)
 
 ## unpoller 3.0.12 - 2024-10-13
 
