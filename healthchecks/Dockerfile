@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/linuxserver/healthchecks:5.0.20261020
+ARG BUILD_FROM=ghcr.io/linuxserver/healthchecks:5.1.20261215
 
 FROM ${BUILD_FROM} AS final
 
