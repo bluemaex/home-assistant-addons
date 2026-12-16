@@ -1,12 +1,20 @@
 # Changelog
 
+## rclone 4.1.1 - 2026-12-16
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update rclone/rclone Docker tag to v1.76.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#675)
+
 ## rclone 4.1.0 - 2026-11-15
 
 ### Changes
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update rclone/rclone Docker tag to v1.76.0 @[renovate[bot]](https://github.com/apps/renovate) (#647)
+- ⏫ Update rclone/rclone Docker tag to v1.76.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#647)
 
 ## rclone 4.0.2 - 2026-10-26
 
@@ -22,21 +30,21 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update rclone/rclone Docker tag to v1.73.0 @[renovate[bot]](https://github.com/apps/renovate) (#483)
-- ⏫ Update rclone/rclone Docker tag to v1.73.1 @[renovate[bot]](https://github.com/apps/renovate) (#499)
-- ⏫ Update rclone/rclone Docker tag to v1.73.2 @[renovate[bot]](https://github.com/apps/renovate) (#508)
-- ⏫ Update rclone/rclone Docker tag to v1.73.3 @[renovate[bot]](https://github.com/apps/renovate) (#516)
-- ⏫ Update rclone/rclone Docker tag to v1.73.4 @[renovate[bot]](https://github.com/apps/renovate) (#528)
-- ⏫ Update rclone/rclone Docker tag to v1.73.5 @[renovate[bot]](https://github.com/apps/renovate) (#531)
-- ⏫ Update rclone/rclone Docker tag to v1.74.0 @[renovate[bot]](https://github.com/apps/renovate) (#536)
-- ⏫ Update rclone/rclone Docker tag to v1.74.1 @[renovate[bot]](https://github.com/apps/renovate) (#538)
-- ⏫ Update rclone/rclone Docker tag to v1.74.2 @[renovate[bot]](https://github.com/apps/renovate) (#544)
-- ⏫ Update rclone/rclone Docker tag to v1.74.3 @[renovate[bot]](https://github.com/apps/renovate) (#547)
-- ⏫ Update HomeAssistant Add-on base image to v3.24 @[renovate[bot]](https://github.com/apps/renovate) (#552)
-- ⏫ Update rclone/rclone Docker tag to v1.74.4 @[renovate[bot]](https://github.com/apps/renovate) (#569)
-- ⏫ Update rclone/rclone Docker tag to v1.75.0 @[renovate[bot]](https://github.com/apps/renovate) (#578)
-- ⏫ Update rclone/rclone Docker tag to v1.75.1 @[renovate[bot]](https://github.com/apps/renovate) (#598)
-- ⏫ Update rclone/rclone Docker tag to v1.75.2 @[renovate[bot]](https://github.com/apps/renovate) (#618)
+- ⏫ Update rclone/rclone Docker tag to v1.73.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#483)
+- ⏫ Update rclone/rclone Docker tag to v1.73.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#499)
+- ⏫ Update rclone/rclone Docker tag to v1.73.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#508)
+- ⏫ Update rclone/rclone Docker tag to v1.73.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#516)
+- ⏫ Update rclone/rclone Docker tag to v1.73.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#528)
+- ⏫ Update rclone/rclone Docker tag to v1.73.5 @[renovate\[bot\]](https://github.com/apps/renovate) (#531)
+- ⏫ Update rclone/rclone Docker tag to v1.74.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#536)
+- ⏫ Update rclone/rclone Docker tag to v1.74.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#538)
+- ⏫ Update rclone/rclone Docker tag to v1.74.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#544)
+- ⏫ Update rclone/rclone Docker tag to v1.74.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#547)
+- ⏫ Update HomeAssistant Add-on base image to v3.24 @[renovate\[bot\]](https://github.com/apps/renovate) (#552)
+- ⏫ Update rclone/rclone Docker tag to v1.74.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#569)
+- ⏫ Update rclone/rclone Docker tag to v1.75.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#578)
+- ⏫ Update rclone/rclone Docker tag to v1.75.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#598)
+- ⏫ Update rclone/rclone Docker tag to v1.75.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#618)
 
 ## rclone 4.0.0 - 2026-01-24
 
@@ -48,13 +56,13 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update rclone/rclone Docker tag to v1.70.2 @[renovate[bot]](https://github.com/apps/renovate) (#406)
-- ⏫ Update rclone/rclone Docker tag to v1.70.3 @[renovate[bot]](https://github.com/apps/renovate) (#409)
-- ⏫ Update rclone/rclone Docker tag to v1.71.0 @[renovate[bot]](https://github.com/apps/renovate) (#428)
-- ⏫ Update rclone/rclone Docker tag to v1.71.1 @[renovate[bot]](https://github.com/apps/renovate) (#439)
-- ⏫ Update rclone/rclone Docker tag to v1.71.2 @[renovate[bot]](https://github.com/apps/renovate) (#448)
-- ⏫ Update rclone/rclone Docker tag to v1.72.0 @[renovate[bot]](https://github.com/apps/renovate) (#463)
-- ⏫ Update HomeAssistant Add-on base image to v3.23 @[renovate[bot]](https://github.com/apps/renovate) (#468)
+- ⏫ Update rclone/rclone Docker tag to v1.70.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#406)
+- ⏫ Update rclone/rclone Docker tag to v1.70.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#409)
+- ⏫ Update rclone/rclone Docker tag to v1.71.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#428)
+- ⏫ Update rclone/rclone Docker tag to v1.71.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#439)
+- ⏫ Update rclone/rclone Docker tag to v1.71.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#448)
+- ⏫ Update rclone/rclone Docker tag to v1.72.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#463)
+- ⏫ Update HomeAssistant Add-on base image to v3.23 @[renovate\[bot\]](https://github.com/apps/renovate) (#468)
 
 ## rclone 3.1.6 - 2025-06-21
 
@@ -62,15 +70,15 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update rclone/rclone Docker tag to v1.68.2 @[renovate[bot]](https://github.com/apps/renovate) (#298)
-- ⏫ Update HomeAssistant Add-on base image to v3.21 @[renovate[bot]](https://github.com/apps/renovate) (#316)
-- ⏫ Update rclone/rclone Docker tag to v1.69.0 @[renovate[bot]](https://github.com/apps/renovate) (#338)
-- ⏫ Update rclone/rclone Docker tag to v1.69.1 @[renovate[bot]](https://github.com/apps/renovate) (#351)
-- ⏫ Update rclone/rclone Docker tag to v1.69.2 @[renovate[bot]](https://github.com/apps/renovate) (#378)
-- ⏫ Update rclone/rclone Docker tag to v1.69.3 @[renovate[bot]](https://github.com/apps/renovate) (#388)
-- ⏫ Update HomeAssistant Add-on base image to v3.22 @[renovate[bot]](https://github.com/apps/renovate) (#397)
-- ⏫ Update rclone/rclone Docker tag to v1.70.0 @[renovate[bot]](https://github.com/apps/renovate) (#400)
-- ⏫ Update rclone/rclone Docker tag to v1.70.1 @[renovate[bot]](https://github.com/apps/renovate) (#401)
+- ⏫ Update rclone/rclone Docker tag to v1.68.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#298)
+- ⏫ Update HomeAssistant Add-on base image to v3.21 @[renovate\[bot\]](https://github.com/apps/renovate) (#316)
+- ⏫ Update rclone/rclone Docker tag to v1.69.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#338)
+- ⏫ Update rclone/rclone Docker tag to v1.69.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#351)
+- ⏫ Update rclone/rclone Docker tag to v1.69.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#378)
+- ⏫ Update rclone/rclone Docker tag to v1.69.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#388)
+- ⏫ Update HomeAssistant Add-on base image to v3.22 @[renovate\[bot\]](https://github.com/apps/renovate) (#397)
+- ⏫ Update rclone/rclone Docker tag to v1.70.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#400)
+- ⏫ Update rclone/rclone Docker tag to v1.70.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#401)
 
 ## rclone 3.1.5 - 2024-10-13
 
