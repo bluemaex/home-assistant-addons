@@ -1,6 +1,6 @@
 ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
 
-FROM ghcr.io/unpoller/unpoller:v5.13.6 AS unpoller-base
+FROM ghcr.io/unpoller/unpoller:v5.14.2 AS unpoller-base
 FROM ${BUILD_FROM} AS final
 
 COPY rootfs /
