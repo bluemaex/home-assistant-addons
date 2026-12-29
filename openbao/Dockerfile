@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.25
 
 FROM ghcr.io/openbao/openbao:2.7.4 AS openbao-base
 FROM ${BUILD_FROM} AS final
