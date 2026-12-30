@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.25
 
 FROM victoriametrics/victoria-metrics:v1.159.0 AS victoriametrics-server
 FROM victoriametrics/vmagent:v1.159.0 AS victoriametrics-agent

@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.25
 
 FROM ghcr.io/unpoller/unpoller:v5.14.2 AS unpoller-base
 FROM ${BUILD_FROM} AS final

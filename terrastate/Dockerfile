@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.25
 
 FROM webhippie/terrastate:2.13.2 AS terrastate-base
 FROM ${BUILD_FROM} AS final

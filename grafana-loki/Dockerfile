@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.25
 
 FROM grafana/loki:3.7.11 AS loki-base
 FROM ${BUILD_FROM} AS final
