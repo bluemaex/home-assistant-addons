@@ -1,5 +1,15 @@
 # Changelog
 
+## healthchecks 3.2.0 - 2027-01-01
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v5.1.20261215 @[renovate\[bot\]](https://github.com/apps/renovate) (#681)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v5.1.20261221 @[renovate\[bot\]](https://github.com/apps/renovate) (#685)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v5.1.20271228 @[renovate\[bot\]](https://github.com/apps/renovate) (#689)
+
 ## healthchecks 3.1.7 - 2026-10-26
 
 ### Changes
@@ -12,28 +22,28 @@
 
 ### Changes
 
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v5 @[renovate[bot]](https://github.com/apps/renovate) (#628)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v5 @[renovate\[bot\]](https://github.com/apps/renovate) (#628)
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.3.20260824 @[renovate[bot]](https://github.com/apps/renovate) (#591)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20260901 @[renovate[bot]](https://github.com/apps/renovate) (#596)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20260907 @[renovate[bot]](https://github.com/apps/renovate) (#600)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20260921 @[renovate[bot]](https://github.com/apps/renovate) (#603)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20261005 @[renovate[bot]](https://github.com/apps/renovate) (#613)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20261012 @[renovate[bot]](https://github.com/apps/renovate) (#620)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20261019 @[renovate[bot]](https://github.com/apps/renovate) (#622)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.3.20260824 @[renovate\[bot\]](https://github.com/apps/renovate) (#591)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20260901 @[renovate\[bot\]](https://github.com/apps/renovate) (#596)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20260907 @[renovate\[bot\]](https://github.com/apps/renovate) (#600)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20260921 @[renovate\[bot\]](https://github.com/apps/renovate) (#603)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20261005 @[renovate\[bot\]](https://github.com/apps/renovate) (#613)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20261012 @[renovate\[bot\]](https://github.com/apps/renovate) (#620)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.4.20261019 @[renovate\[bot\]](https://github.com/apps/renovate) (#622)
 
 ## healthchecks 3.1.5 - 2026-08-18
 
 ### Changes
 
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4 @[renovate[bot]](https://github.com/apps/renovate) (#558)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4 @[renovate\[bot\]](https://github.com/apps/renovate) (#558)
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.3.20260803 @[renovate[bot]](https://github.com/apps/renovate) (#566)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.3.20260816 @[renovate[bot]](https://github.com/apps/renovate) (#581)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.3.20260803 @[renovate\[bot\]](https://github.com/apps/renovate) (#566)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v4.3.20260816 @[renovate\[bot\]](https://github.com/apps/renovate) (#581)
 
 ## healthchecks 3.1.4 - 2026-01-24
 
@@ -41,23 +51,23 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250623 @[renovate[bot]](https://github.com/apps/renovate) (#403)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250705 @[renovate[bot]](https://github.com/apps/renovate) (#407)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250714 @[renovate[bot]](https://github.com/apps/renovate) (#414)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250721 @[renovate[bot]](https://github.com/apps/renovate) (#415)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250728 @[renovate[bot]](https://github.com/apps/renovate) (#420)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250804 @[renovate[bot]](https://github.com/apps/renovate) (#421)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250811 @[renovate[bot]](https://github.com/apps/renovate) (#424)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250825 @[renovate[bot]](https://github.com/apps/renovate) (#429)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.11.20250828 @[renovate[bot]](https://github.com/apps/renovate) (#431)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.12.20251126 @[renovate[bot]](https://github.com/apps/renovate) (#464)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251130 @[renovate[bot]](https://github.com/apps/renovate) (#465)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251208 @[renovate[bot]](https://github.com/apps/renovate) (#467)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251215 @[renovate[bot]](https://github.com/apps/renovate) (#469)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251222 @[renovate[bot]](https://github.com/apps/renovate) (#470)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20260104 @[renovate[bot]](https://github.com/apps/renovate) (#472)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20260112 @[renovate[bot]](https://github.com/apps/renovate) (#473)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20260119 @[renovate[bot]](https://github.com/apps/renovate) (#474)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250623 @[renovate\[bot\]](https://github.com/apps/renovate) (#403)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250705 @[renovate\[bot\]](https://github.com/apps/renovate) (#407)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250714 @[renovate\[bot\]](https://github.com/apps/renovate) (#414)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250721 @[renovate\[bot\]](https://github.com/apps/renovate) (#415)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250728 @[renovate\[bot\]](https://github.com/apps/renovate) (#420)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250804 @[renovate\[bot\]](https://github.com/apps/renovate) (#421)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250811 @[renovate\[bot\]](https://github.com/apps/renovate) (#424)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250825 @[renovate\[bot\]](https://github.com/apps/renovate) (#429)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.11.20250828 @[renovate\[bot\]](https://github.com/apps/renovate) (#431)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.12.20251126 @[renovate\[bot\]](https://github.com/apps/renovate) (#464)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251130 @[renovate\[bot\]](https://github.com/apps/renovate) (#465)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251208 @[renovate\[bot\]](https://github.com/apps/renovate) (#467)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251215 @[renovate\[bot\]](https://github.com/apps/renovate) (#469)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20251222 @[renovate\[bot\]](https://github.com/apps/renovate) (#470)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20260104 @[renovate\[bot\]](https://github.com/apps/renovate) (#472)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20260112 @[renovate\[bot\]](https://github.com/apps/renovate) (#473)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.13.20260119 @[renovate\[bot\]](https://github.com/apps/renovate) (#474)
 
 ## healthchecks 3.1.3 - 2025-06-21
 
@@ -65,25 +75,25 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.6.20241014 @[renovate[bot]](https://github.com/apps/renovate) (#285)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241021 @[renovate[bot]](https://github.com/apps/renovate) (#289)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241028 @[renovate[bot]](https://github.com/apps/renovate) (#292)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241104 @[renovate[bot]](https://github.com/apps/renovate) (#294)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241111 @[renovate[bot]](https://github.com/apps/renovate) (#297)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241118 @[renovate[bot]](https://github.com/apps/renovate) (#303)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241125 @[renovate[bot]](https://github.com/apps/renovate) (#307)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241202 @[renovate[bot]](https://github.com/apps/renovate) (#310)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.8.20241209 @[renovate[bot]](https://github.com/apps/renovate) (#317)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20241220 @[renovate[bot]](https://github.com/apps/renovate) (#324)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20241223 @[renovate[bot]](https://github.com/apps/renovate) (#325)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20241224 @[renovate[bot]](https://github.com/apps/renovate) (#326)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20251230 @[renovate[bot]](https://github.com/apps/renovate) (#327)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250509 @[renovate[bot]](https://github.com/apps/renovate) (#382)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250512 @[renovate[bot]](https://github.com/apps/renovate) (#385)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250519 @[renovate[bot]](https://github.com/apps/renovate) (#387)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250526 @[renovate[bot]](https://github.com/apps/renovate) (#392)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250609 @[renovate[bot]](https://github.com/apps/renovate) (#396)
-- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250616 @[renovate[bot]](https://github.com/apps/renovate) (#399)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.6.20241014 @[renovate\[bot\]](https://github.com/apps/renovate) (#285)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241021 @[renovate\[bot\]](https://github.com/apps/renovate) (#289)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241028 @[renovate\[bot\]](https://github.com/apps/renovate) (#292)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241104 @[renovate\[bot\]](https://github.com/apps/renovate) (#294)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241111 @[renovate\[bot\]](https://github.com/apps/renovate) (#297)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241118 @[renovate\[bot\]](https://github.com/apps/renovate) (#303)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241125 @[renovate\[bot\]](https://github.com/apps/renovate) (#307)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.7.20241202 @[renovate\[bot\]](https://github.com/apps/renovate) (#310)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.8.20241209 @[renovate\[bot\]](https://github.com/apps/renovate) (#317)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20241220 @[renovate\[bot\]](https://github.com/apps/renovate) (#324)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20241223 @[renovate\[bot\]](https://github.com/apps/renovate) (#325)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20241224 @[renovate\[bot\]](https://github.com/apps/renovate) (#326)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.9.20251230 @[renovate\[bot\]](https://github.com/apps/renovate) (#327)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250509 @[renovate\[bot\]](https://github.com/apps/renovate) (#382)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250512 @[renovate\[bot\]](https://github.com/apps/renovate) (#385)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250519 @[renovate\[bot\]](https://github.com/apps/renovate) (#387)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250526 @[renovate\[bot\]](https://github.com/apps/renovate) (#392)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250609 @[renovate\[bot\]](https://github.com/apps/renovate) (#396)
+- ⏫ Update ghcr.io/linuxserver/healthchecks Docker tag to v3.10.20250616 @[renovate\[bot\]](https://github.com/apps/renovate) (#399)
 
 ## healthchecks 3.1.2 - 2024-10-13
 
