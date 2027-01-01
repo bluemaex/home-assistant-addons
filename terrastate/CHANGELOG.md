@@ -1,5 +1,14 @@
 # Changelog
 
+## terrastate 0.3.0 - 2027-01-01
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update webhippie/terrastate Docker tag to v2.13.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#686)
+- ⏫ Update ghcr.io/home-assistant/base Docker tag to v3.25 @[renovate\[bot\]](https://github.com/apps/renovate) (#690)
+
 ## terrastate 0.2.0 - 2026-12-16
 
 ### Changes
