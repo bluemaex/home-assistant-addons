@@ -1,12 +1,21 @@
 # Changelog
 
+## openbao 0.3.0 - 2027-01-01
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.4 @[renovate\[bot\]](https://github.com/apps/renovate) (#682)
+- ⏫ Update ghcr.io/home-assistant/base Docker tag to v3.25 @[renovate\[bot\]](https://github.com/apps/renovate) (#690)
+
 ## openbao 0.2.4 - 2026-12-02
 
 ### Changes
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.3 @[renovate[bot]](https://github.com/apps/renovate) (#658)
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.3 @[renovate\[bot\]](https://github.com/apps/renovate) (#658)
 
 ## openbao 0.2.3 - 2026-11-01
 
@@ -14,7 +23,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.2 @[renovate[bot]](https://github.com/apps/renovate) (#637)
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#637)
 
 ## openbao 0.2.2 - 2026-10-26
 
@@ -30,7 +39,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.1 @[renovate[bot]](https://github.com/apps/renovate) (#609)
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#609)
 
 ## openbao 0.2.0 - 2026-09-29
 
@@ -40,7 +49,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.0 @[renovate[bot]](https://github.com/apps/renovate) (#604)
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.7.0 @[renovate\[bot\]](https://github.com/apps/renovate) (#604)
 
 ## openbao 0.1.4 - 2026-08-23
 
@@ -62,7 +71,7 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.6.2 @[renovate[bot]](https://github.com/apps/renovate) (#582)
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.6.2 @[renovate\[bot\]](https://github.com/apps/renovate) (#582)
 
 ## openbao 0.1.1 - 2026-08-18
 
@@ -70,8 +79,8 @@
 
 #### ⬆️ Dependency updates
 
-- ⏫ Update HomeAssistant Add-on base image to v3.24 @[renovate[bot]](https://github.com/apps/renovate) (#552)
-- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.6.1 @[renovate[bot]](https://github.com/apps/renovate) (#518)
+- ⏫ Update HomeAssistant Add-on base image to v3.24 @[renovate\[bot\]](https://github.com/apps/renovate) (#552)
+- ⏫ Update ghcr.io/openbao/openbao Docker tag to v2.6.1 @[renovate\[bot\]](https://github.com/apps/renovate) (#518)
 
 ## openbao 0.1.0 - 2026-03-10
 
