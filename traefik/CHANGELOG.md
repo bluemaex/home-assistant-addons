@@ -1,5 +1,14 @@
 # Changelog
 
+## traefik 5.1.0 - 2027-01-01
+
+### Changes
+
+#### ⬆️ Dependency updates
+
+- ⏫ Update traefik Docker tag to v2.11.67 @[renovate\[bot\]](https://github.com/apps/renovate) (#683)
+- ⏫ Update ghcr.io/home-assistant/base Docker tag to v3.25 @[renovate\[bot\]](https://github.com/apps/renovate) (#690)
+
 ## traefik 5.0.6 - 2026-12-16
 
 ### Changes
